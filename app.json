@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "app-siswa",
-    "slug": "app-siswa",
+    "name": "SekolahKu Siswa",
+    "slug": "sekolahku-siswa",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
